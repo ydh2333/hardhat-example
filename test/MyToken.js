@@ -59,10 +59,14 @@ describe("MyToken test", async () => {
 
         // 转一半金额到账户2
         const resp =  await MyTokenContract.transfer(account2.address, initialSupply / 2);
-        // console.log("转账结果", resp);
+        console.log("转账结果", resp);
 
         const balance2 = await MyTokenContract.balanceOf(account2.address);
         expect(balance2).to.equal(initialSupply / 2);
 
+    })
+
+    it("test3", async () => {
+        console.log("test3");
     })
 });
